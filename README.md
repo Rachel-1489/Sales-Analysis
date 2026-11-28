@@ -38,8 +38,8 @@ The dataset contains information about retail transactions, including:
 - Jupyter Notebook
 - Pandas
 - Matplotlib
-- NumPy (if used)
-- Seaborn (if used)
+- NumPy
+- Seaborn
 
 5. Data Analysis Process
 
