@@ -2,84 +2,75 @@
 
 1. Project Overview
 
-This project focuses on analyzing retail sales data to uncover meaningful insights into sales performance, customer purchasing behaviour, product trends and revenue generation.
+This project involves analyzing retail sales data using Python to understand sales performance, product trends, order patterns and customer purchasing behaviour.
 
-The analysis uses Python to explore the dataset, identify patterns and generate insights that can support better business decision-making.
+The analysis is performed using the "sales_data_sample.csv" dataset, which contains 25 columns covering order details, sales figures, product information, customer details and geographical information.
 
-2. Project Objectives
+The goal is to transform raw sales data into meaningful insights that can support business decision-making.
 
-The main objectives of this project are:
+2. Dataset Description
 
-- Analyze overall retail sales performance.
-- Understand customer purchasing behaviour.
-- Identify product and category sales trends.
-- Examine revenue patterns.
-- Discover meaningful business insights from the data.
-- Support data-driven business decisions.
+The dataset contains information about retail transactions, including:
 
-3. Tools and Technologies
+- Order numbers and order dates.
+- Quantity of products ordered.
+- Product prices and sales revenue.
+- Order status.
+- Product lines and product codes.
+- Customer information.
+- Geographical details such as city and country.
+- Deal size categories.
+- Monthly, quarterly and yearly sales information.
 
-The following tools and technologies are used in this project:
+3. Project Objectives
 
-- Python: Data analysis and processing.
-- Jupyter Notebook: Writing and executing Python code.
-- Pandas: Data manipulation and analysis.
-- NumPy: Numerical operations.
-- Matplotlib: Data visualization.
-- Seaborn: Statistical data visualization.
+- Analyze overall sales performance.
+- Examine sales trends across different months, quarters and years.
+- Identify high-performing product lines.
+- Analyze order quantities and sales revenue.
+- Understand customer purchasing patterns.
+- Explore sales distribution across different geographical locations.
+- Generate insights to support business decisions.
 
-Adjust this list to match the libraries you actually used.
+4. Tools and Technologies
 
-4. Project Methodology
+- Python
+- Jupyter Notebook
+- Pandas
+- Matplotlib
+- NumPy (if used)
+- Seaborn (if used)
 
-The project follows these stages:
+5. Data Analysis Process
 
-1. Data loading and exploration.
-2. Data inspection and understanding.
+1. Data loading and initial inspection.
+2. Data exploration and understanding.
 3. Data cleaning and preprocessing.
 4. Exploratory Data Analysis (EDA).
-5. Data visualization.
-6. Interpretation of results.
-7. Business insights and recommendations.
+5. Sales trend analysis.
+6. Data visualization.
+7. Interpretation of findings.
 
-5. Key Areas of Analysis
+6. Key Areas of Analysis
 
-The analysis focuses on:
+- Revenue and sales performance.
+- Product line performance.
+- Monthly and quarterly sales trends.
+- Order quantities.
+- Customer purchasing behaviour.
+- Geographical sales distribution.
+- Deal size analysis.
 
-- Sales performance.
-- Customer purchasing patterns.
-- Product performance.
-- Revenue trends.
-- Retail business performance.
+7. Key Findings
 
-6. Key Findings
+This section will present the actual findings obtained from the analysis, supported by statistical results and visualizations.
 
-This section presents the important findings obtained from the analysis.
+8. Conclusion
 
-To be updated with actual findings and visualizations from the project.
+This project demonstrates how Python can be used to explore retail sales data, identify patterns and generate meaningful business insights. It also provides practical experience in data manipulation, exploratory data analysis and visualization.
 
-7. Business Recommendations
-
-Recommendations will be developed based on the findings to help businesses:
-
-- Improve sales performance.
-- Understand customer needs.
-- Identify high-performing products.
-- Make informed business decisions.
-
-8. Project Files
-
-- "Retail_Sales_Analysis.ipynb" – Jupyter Notebook containing the analysis.
-- "retail_sales.csv" – Dataset used for the analysis.
-
-9. Conclusion
-
-This project demonstrates the application of Python in retail sales analysis, data exploration and visualization. It highlights how data can be transformed into meaningful information to support business understanding and decision-making.
-
-10. Author
+9. Author
 
 Zawedde Racheal
 
-Aspiring Data Analyst | Data Science Enthusiast
-
-Interested in Data Analytics, Data Science and Business Intelligence.
+Data Science | Data Analytics | Business Intelligence
